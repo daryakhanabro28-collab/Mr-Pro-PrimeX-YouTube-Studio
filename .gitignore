@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor & temp files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Local archives / build artifacts
+*.zip
+*.tar.gz
